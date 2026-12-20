@@ -1,0 +1,30 @@
+Folioverse · Theme credits and integration record
+
+ThreeUI Community — https://threeui.com/terms · https://threeui.com/
+Community package @designcodeio/threeui 1.2.0, MIT, copyright 2026 Meng To. See /LICENSE.txt, /ASSET-LICENSES.md.txt, /FONT-LICENSES.md.txt, /THIRD_PARTY_NOTICES.md.txt, /inter-license.txt and /three/LICENSE. React and React DOM copyright Meta Platforms, Inc. and affiliates, MIT (see /react-license.txt).
+
+The ThreeUI catalog lists these six items as Community. The MIT package covers Community component code and ThreeUI-authored imagery; bundled open fonts are OFL, Three.js MIT. Pro source may not be redistributed as templates or a generator. Community listing is not independent clearance for every third-party asset. The three Aura sections are not in the audited npm release. No separate generator/resale grant for their media or their fonts was found in the manifests. Confirm rights with the creators before distributing or monetizing this builder. Premium is preview only.
+
+Vanta Rift · Gameplay Tabs — Aksonvady Phomhome https://vanta-rift.aura.build/
+Étale · Numeral Plates — Vannarot Roeung https://tale-52-17.aura.build/
+Pocket Quest · Heroes — Aksonvady Phomhome https://pocket-quest.aura.build/
+
+Source audit: vendor/ contains the original registered JSON bundles from https://threeui.com/source-code/. Each inline code string, external source and asset was SHA-256 checked against its entry. Public page URLs returned rewritten bytes; matching originals for all three HTML files and secret-pathways-assets/fonts.css came from the MIT package lib-dist/assets. Both local three.min.js files and all 49 listed assets matched. Documents and binaries remain at the registered public paths. The app uses the document entrypoints, not the catalog wrappers or documentation pages. The template React wrappers and CSS are preserved within the JSON, not imported globally.
+
+Canonical HTML SHA-256:
+kage.html c8e06b90397ac246baf0ab6f32f5f6b570acc6fe03c7009f711b579fb72d9f49
+complete-shelf-v2.html 606f200fed8602c243f40a11c8c364f0e625c57f80e7c97dc76419da207f198e
+inner-green-3d.html 69c3694bd63f44ef9f007ebe4dac57a83e4402e0cdf6b54dd10b96dd4f05e197
+
+Adaptations (src/app/scene.tsx, model.ts, globals.css): isolated iframe per document, portfolio masthead / work jump, profile, projects and links in normal document flow. Live text via DOM textContent, focus outlines and accent CSS, long scene text clipped for fit, full text in work view. Registered responsive CSS and input handlers still run; no claim of exact visual or animation equivalence. Motion off, frame hidden or offscreen: remove scene, display poster; resuming restarts it. Click to load inline previews. Kage and Shelf promotional art generated separately; other posters are derived crops, conversions and composites of source assets. No remote catalog thumbnails.
+
+Kage: Onest 400/300, #e0231c, 46/17, -.012em. Replaced brand, heading lines, bio, gate and pathways copy, project labels and captions; kept temple chapters and navigation. Compact preview requests native low quality.
+Complete Shelf: Iowan Old Style (system fallback Georgia) / Inter 400/400, #c87046, 60/12, -.055em. portfolio-shelf.html is a separate derived document: local Inter and local Three 0.165.0 import map instead of CDNs; runtime project binding for the seven volume records and selected / detail text. Personal header. Unfilled volumes, sample spreads and cover artwork stay authored examples.
+Sylva: living-green inner-green-3d, Lexend 300/300, #ffffff, 63/16.5, -.006em. Name lines, lede, intro and featured cards, work label, play accessibility label and work scrolling on liquid buttons, knobs and Discover. No film or audio supplied.
+Vanta Rift section: profile heading, tab names and selected panel text for first three projects; authored tab images retained.
+Étale section: collection caption, three project captions and descriptions, footer line. Original numeral imagery and scroll films retained.
+Pocket Heroes section: profile kicker and introduction; character choices and game remain the authored showcase. Project details follow it. All three are sections inside a portfolio, not standalone full-page templates.
+
+Premium demo: Sylva portal-scan timing on a light sweep for Kage, Shelf, Vanta and Pocket; Kage glow-pulse timing on a warm overlay for Shelf, Sylva, Étale and Pocket. Adapted overlay geometry, not scene replacement. No payments or entitlement system. Music omitted pending rights and storage.
+
+Storage: browser drafts per theme, public snapshots in PostgreSQL, one per theme per owner cookie (one year, no account recovery). Deleting cookies or switching browsers loses management access. Images resized to JPEG and stored inline, request limit 3.9 MB. Public deployment should add authenticated recovery, abuse controls, rate limits, quotas, backups and object storage. No paid service required by this implementation.
